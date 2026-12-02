@@ -3,7 +3,7 @@ import config
 import compat; compat.setup_all()
 
 """
-Counterfactual rollouts for the Decision Support Visualization (ANOR paper, Sec.
+Counterfactual rollouts for the Decision Support Visualization (paper, Sec.
 "Decision Support Visualization for Human-AI Collaboration", Algorithm 1).
 
 For a fixed race, lap n and driver, force each candidate action

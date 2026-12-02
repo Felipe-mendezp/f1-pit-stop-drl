@@ -1,10 +1,10 @@
 # AI-Assisted Decision Support for Formula 1 Pit-Stop Strategy: Deep Reinforcement Learning and Mathematical Programming
 
 Code, data, trained agents and final figures for the article by **Felipe Méndez and Charles Thraves**
-(Department of Industrial Engineering, University of Chile), submitted to *Annals of Operations Research*.
+(Department of Industrial Engineering, University of Chile), currently under review.
 
 > Archived on Zenodo — concept DOI [`10.5281/zenodo.20060265`](https://doi.org/10.5281/zenodo.20060265)
-> (always resolves to the latest version). **v2.0.0** is the version of the ANOR manuscript.
+> (always resolves to the latest version). **v2.0.0** is the version that accompanies the current manuscript.
 
 The repository contains a race simulator for 2024 Formula 1 Grands Prix calibrated on 2021–2023 race
 data (lap-time, yellow-flag, overtaking and rival-strategy models), five deep reinforcement learning
@@ -313,11 +313,10 @@ the value of following it changes from lap to lap: stopping pays only from lap 3
 ## Citation
 
 ```bibtex
-@article{mendez_thraves_pitstops,
+@unpublished{mendez_thraves_pitstops,
   author  = {M{\'e}ndez, Felipe and Thraves, Charles},
   title   = {{AI}-Assisted Decision Support for {Formula} 1 Pit-Stop Strategy: Deep Reinforcement Learning and Mathematical Programming},
-  journal = {Annals of Operations Research},
-  note    = {Under review},
+  note    = {Manuscript under review},
   year    = {2026}
 }
 @software{mendez_thraves_code,
@@ -332,9 +331,9 @@ the value of following it changes from lap to lap: stopping pays only from lap 3
 
 ## Version history
 
-* **v2.0.0 (2026)**: version of the *Annals of Operations Research* manuscript, with the simulator v10eGQ and the agents
+* **v2.0.0 (2026)**: version accompanying the current manuscript, with the simulator v10eGQ and the agents
   v10g and v10gsm. See "Development history" for what changed.
-* v1.1.0 / v1.0.0 (2026): earlier submission snapshots (version DOIs `10.5281/zenodo.20060266` for v1.0.0 and `10.5281/zenodo.20114287` for v1.1.0).
+* v1.1.0 / v1.0.0 (2026): earlier snapshots (version DOIs `10.5281/zenodo.20060266` for v1.0.0 and `10.5281/zenodo.20114287` for v1.1.0).
 
 ## License
 

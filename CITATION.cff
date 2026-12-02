@@ -28,13 +28,12 @@ keywords:
   - "Quadratic Mixed-Integer Programming"
   - "Formula 1"
 preferred-citation:
-  type: article
+  type: unpublished
   title: "AI-Assisted Decision Support for Formula 1 Pit-Stop Strategy: Deep Reinforcement Learning and Mathematical Programming"
   authors:
     - family-names: "Méndez"
       given-names: "Felipe"
     - family-names: "Thraves"
       given-names: "Charles"
-  journal: "Annals of Operations Research"
   year: 2026
-  notes: "Under review"
+  notes: "Manuscript under review"
