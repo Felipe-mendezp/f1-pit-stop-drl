@@ -4,7 +4,7 @@ Code, data, trained agents and final figures for the article by **Felipe Méndez
 (Department of Industrial Engineering, University of Chile), currently under review.
 
 > Archived on Zenodo — concept DOI [`10.5281/zenodo.20060265`](https://doi.org/10.5281/zenodo.20060265)
-> (always resolves to the latest version). **v2.0.0** is the version that accompanies the current manuscript.
+> (always resolves to the latest version). **v2.0.1** is the version that accompanies the current manuscript.
 
 The repository contains a race simulator for 2024 Formula 1 Grands Prix calibrated on 2021–2023 race
 data (lap-time, yellow-flag, overtaking and rival-strategy models), five deep reinforcement learning
@@ -322,7 +322,7 @@ the value of following it changes from lap to lap: stopping pays only from lap 3
 @software{mendez_thraves_code,
   author    = {M{\'e}ndez, Felipe and Thraves, Charles},
   title     = {Data and Code for: {AI}-Assisted Decision Support for {Formula} 1 Pit-Stop Strategy},
-  version   = {2.0.0},
+  version   = {2.0.1},
   publisher = {Zenodo},
   doi       = {10.5281/zenodo.20060265},
   url       = {https://doi.org/10.5281/zenodo.20060265}
@@ -331,8 +331,9 @@ the value of following it changes from lap to lap: stopping pays only from lap 3
 
 ## Version history
 
-* **v2.0.0 (2026)**: version accompanying the current manuscript, with the simulator v10eGQ and the agents
-  v10g and v10gsm. See "Development history" for what changed.
+* **v2.0.1 (2026)**: documentation-only update of v2.0.0 (citation metadata); same code, simulator, agents and
+  results. The models and rollouts archives are unchanged and keep their v2.0.0 file names.
+* v2.0.0 (2026): simulator v10eGQ and the agents v10g and v10gsm. See "Development history" for what changed.
 * v1.1.0 / v1.0.0 (2026): earlier snapshots (version DOIs `10.5281/zenodo.20060266` for v1.0.0 and `10.5281/zenodo.20114287` for v1.1.0).
 
 ## License
