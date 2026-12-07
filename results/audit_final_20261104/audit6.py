@@ -1,5 +1,5 @@
 import pandas as pd, numpy as np, re, glob, pickle, os, sys, json
-P='../../Paper/ANOR/F1GTR_paper_ANOR/supplementary.tex'
+P=os.environ.get('F1_SUPPLEMENTARY_TEX','../../Paper/supplementary.tex')  # path to the manuscript's supplementary.tex
 txt=[l for l in open(P,encoding='utf-8') if not l.lstrip().startswith('%')]
 cl=lambda s:re.sub(r'\\vten\{([^}]*)\}',r'\1',s)
 rows=[];gp=None

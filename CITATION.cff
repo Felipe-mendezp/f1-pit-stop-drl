@@ -11,8 +11,8 @@ authors:
     given-names: "Charles"
     affiliation: "Department of Industrial Engineering, University of Chile, Santiago, Chile"
     email: "cthraves@dii.uchile.cl"
-version: "2.0.0"
-date-released: "2026-11-18"
+version: "2.0.1"
+date-released: "2026-12-02"
 license: MIT
 repository-code: "https://github.com/Felipe-mendezp/f1-pit-stop-drl"
 url: "https://github.com/Felipe-mendezp/f1-pit-stop-drl"
@@ -28,13 +28,12 @@ keywords:
   - "Quadratic Mixed-Integer Programming"
   - "Formula 1"
 preferred-citation:
-  type: article
+  type: unpublished
   title: "AI-Assisted Decision Support for Formula 1 Pit-Stop Strategy: Deep Reinforcement Learning and Mathematical Programming"
   authors:
     - family-names: "Méndez"
       given-names: "Felipe"
     - family-names: "Thraves"
       given-names: "Charles"
-  journal: "Annals of Operations Research"
   year: 2026
-  notes: "Under review"
+  notes: "Manuscript under review"

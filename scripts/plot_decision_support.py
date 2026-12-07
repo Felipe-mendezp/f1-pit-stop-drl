@@ -1,7 +1,7 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 """
-Render the Decision Support Visualization figure (ANOR paper).
+Render the Decision Support Visualization figure (paper).
 
 Reads the counterfactual-rollout outcomes produced by decision_support_rollouts.py
 and draws a 2x2 grid of final-position histograms (one panel per candidate action).
