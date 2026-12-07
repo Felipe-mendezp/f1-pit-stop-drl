@@ -1,4 +1,4 @@
-# AI-Assisted Decision Support for Formula 1 Pit-Stop Strategy: Deep Reinforcement Learning and Mathematical Programming
+# Deep Reinforcement Learning versus Mathematical Programming for Formula 1 Pit-Stop Strategy: A Data-Calibrated Simulation Study
 
 Code, data, trained agents and final figures for the article by **Felipe Méndez and Charles Thraves**
 (Department of Industrial Engineering, University of Chile), currently under review.
@@ -317,13 +317,13 @@ the value of following it changes from lap to lap: stopping pays only from lap 3
 ```bibtex
 @unpublished{mendez_thraves_pitstops,
   author  = {M{\'e}ndez, Felipe and Thraves, Charles},
-  title   = {{AI}-Assisted Decision Support for {Formula} 1 Pit-Stop Strategy: Deep Reinforcement Learning and Mathematical Programming},
+  title   = {Deep Reinforcement Learning versus Mathematical Programming for {Formula} 1 Pit-Stop Strategy: A Data-Calibrated Simulation Study},
   note    = {Manuscript under review},
   year    = {2026}
 }
 @software{mendez_thraves_code,
   author    = {M{\'e}ndez, Felipe and Thraves, Charles},
-  title     = {Data and Code for: {AI}-Assisted Decision Support for {Formula} 1 Pit-Stop Strategy},
+  title     = {Data and Code for: Deep Reinforcement Learning versus Mathematical Programming for {Formula} 1 Pit-Stop Strategy},
   version   = {2.1.0},
   publisher = {Zenodo},
   doi       = {10.5281/zenodo.20060265},
@@ -334,7 +334,7 @@ the value of following it changes from lap to lap: stopping pays only from lap 3
 ## Version history
 
 * **v2.1.0 (2026)**: adds the robustness check in the training simulator (Table P.2) and the championship-points
-  differences (Table P.1) of the current manuscript; same simulator, agents and results otherwise. The models and
+  differences (Table P.1) of the current manuscript (version DOI `10.5281/zenodo.24949599`); same simulator, agents and results otherwise. The models and
   rollouts archives are unchanged and keep their v2.0.0 file names.
 * v2.0.1 (2026): documentation-only update of v2.0.0 (citation metadata); same code, simulator, agents and
   results (version DOI `10.5281/zenodo.24760591`). The models and rollouts archives are unchanged and keep their v2.0.0 file names.

@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this software or data, please cite both the article and this archive."
-title: "Data and Code for: AI-Assisted Decision Support for Formula 1 Pit-Stop Strategy: Deep Reinforcement Learning and Mathematical Programming"
+title: "Data and Code for: Deep Reinforcement Learning versus Mathematical Programming for Formula 1 Pit-Stop Strategy: A Data-Calibrated Simulation Study"
 type: software
 authors:
   - family-names: "Méndez"
@@ -29,7 +29,7 @@ keywords:
   - "Formula 1"
 preferred-citation:
   type: unpublished
-  title: "AI-Assisted Decision Support for Formula 1 Pit-Stop Strategy: Deep Reinforcement Learning and Mathematical Programming"
+  title: "Deep Reinforcement Learning versus Mathematical Programming for Formula 1 Pit-Stop Strategy: A Data-Calibrated Simulation Study"
   authors:
     - family-names: "Méndez"
       given-names: "Felipe"
