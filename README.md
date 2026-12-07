@@ -4,7 +4,7 @@ Code, data, trained agents and final figures for the article by **Felipe Méndez
 (Department of Industrial Engineering, University of Chile), currently under review.
 
 > Archived on Zenodo — concept DOI [`10.5281/zenodo.20060265`](https://doi.org/10.5281/zenodo.20060265)
-> (always resolves to the latest version). **v2.0.1** is the version that accompanies the current manuscript.
+> (always resolves to the latest version). **v2.1.0** is the version that accompanies the current manuscript.
 
 The repository contains a race simulator for 2024 Formula 1 Grands Prix calibrated on 2021–2023 race
 data (lap-time, yellow-flag, overtaking and rival-strategy models), five deep reinforcement learning
@@ -91,6 +91,8 @@ belong to earlier versions and need models that are not shipped.
 | Figs. 6 and 7, Table P.1 | `qmip_vs_drl_stochastic_boxplot.pdf`, `all_gps_2024_qmip_boxplot.pdf` | `reproduce/pipeline_v10g_20261031.sh figs`, `results/world2024_v9r2_20261023/fig7_actual_20261027.py`; Table P.1 with significance marks: `results/world2024_v10g_20261031/ci_table_v10g_20261111.py` | `results/world2024_v10g_20261031/`, `results/overtake_noise_frac_20261030/l000_r28_k/` |
 | Figs. 8 and 9, Fig. Q.1 | `decision_support_real_lap7.pdf`, `saudi_arabian_nor_real_evolution_points.pdf`, `decision_stints_real_lap7.pdf` (Fig. Q.1) | `results/decision_support_v10gw24belief_20261103/figs_paper_20261103.sh` | rollouts archive, `retrained_v10g_20261030/selected` |
 | Fig. 10 | `realhist_best.pdf` | `scripts/plot_realhist_best_20261111.py --gp bahrain_alo --vals results/decision_support_v10gsmrealhist_20261102/verif_best_20261111 --no-title` (environment of `fig11_20261103.sh`) | `compare_laps_20261103.csv` (choice of the best action), `verif_best_20261111/PPO/` (independent rollouts, seeds 100000+, `run_verif_20261111.sh`) |
+| Table P.1, rows "Difference in points with QMIP" | (table rows) | `results/world2024_v10g_20261031/points_diff_20261207.py` | `results/world2024_v10g_20261031/fig6_2024_realdnf/`, `fig7_2024/` |
+| Table P.2 (robustness check in the training simulator) | (table) | `reproduce/calib_trainsim_20261207.sh fig6` and `fig7` (500 races per GP; about 20 and 50 min on a laptop with 8 parallel jobs), then `results/calib_trainsim_20261207/compare_20261207.py` | `retrained_v10g_20261030/selected`, `results/calib_trainsim_20261207/fig6_none_realdnf/`, `fig7_none/` |
 | Fig. R.1 | `realhist_stints.pdf` | `results/decision_support_v10gsmrealhist_20261102/fig11_20261103.sh` | rollouts archive, `compare_laps_20261103.csv`, `figs/stints_cache_20261026.json` |
 | Fig. J.1 | `laptimes_outliers_2022.pdf` | `results/sim_v10eGQ_20261028/outliers_us_v10_20261027.py` | `data/` |
 | Table E.1 | body of the table | `tyre_sets_20261103/run_20261103.sh`, `scripts/table_tyre_sets_decisions_20261103.py` | rollouts archive, simulator |
@@ -322,7 +324,7 @@ the value of following it changes from lap to lap: stopping pays only from lap 3
 @software{mendez_thraves_code,
   author    = {M{\'e}ndez, Felipe and Thraves, Charles},
   title     = {Data and Code for: {AI}-Assisted Decision Support for {Formula} 1 Pit-Stop Strategy},
-  version   = {2.0.1},
+  version   = {2.1.0},
   publisher = {Zenodo},
   doi       = {10.5281/zenodo.20060265},
   url       = {https://doi.org/10.5281/zenodo.20060265}
@@ -331,7 +333,10 @@ the value of following it changes from lap to lap: stopping pays only from lap 3
 
 ## Version history
 
-* **v2.0.1 (2026)**: documentation-only update of v2.0.0 (citation metadata); same code, simulator, agents and
+* **v2.1.0 (2026)**: adds the robustness check in the training simulator (Table P.2) and the championship-points
+  differences (Table P.1) of the current manuscript; same simulator, agents and results otherwise. The models and
+  rollouts archives are unchanged and keep their v2.0.0 file names.
+* v2.0.1 (2026): documentation-only update of v2.0.0 (citation metadata); same code, simulator, agents and
   results (version DOI `10.5281/zenodo.24760591`). The models and rollouts archives are unchanged and keep their v2.0.0 file names.
 * v2.0.0 (2026): simulator v10eGQ and the agents v10g and v10gsm (version DOI `10.5281/zenodo.24361704`). See "Development history" for what changed.
 * v1.1.0 / v1.0.0 (2026): earlier snapshots (version DOIs `10.5281/zenodo.20060266` for v1.0.0 and `10.5281/zenodo.20114287` for v1.1.0).

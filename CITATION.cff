@@ -11,8 +11,8 @@ authors:
     given-names: "Charles"
     affiliation: "Department of Industrial Engineering, University of Chile, Santiago, Chile"
     email: "cthraves@dii.uchile.cl"
-version: "2.0.1"
-date-released: "2026-12-02"
+version: "2.1.0"
+date-released: "2026-12-07"
 license: MIT
 repository-code: "https://github.com/Felipe-mendezp/f1-pit-stop-drl"
 url: "https://github.com/Felipe-mendezp/f1-pit-stop-drl"
