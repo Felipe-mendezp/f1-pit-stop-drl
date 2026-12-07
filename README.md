@@ -333,7 +333,7 @@ the value of following it changes from lap to lap: stopping pays only from lap 3
 ## Version history
 
 * **v2.0.0 (2026)**: version of the *Annals of Operations Research* manuscript, with the simulator v10eGQ and the agents
-  v10g and v10gsm. See "Development history" for what changed.
+  v10g and v10gsm (version DOI `10.5281/zenodo.24361704`). See "Development history" for what changed.
 * v1.1.0 / v1.0.0 (2026): earlier submission snapshots (version DOIs `10.5281/zenodo.20060266` for v1.0.0 and `10.5281/zenodo.20114287` for v1.1.0).
 
 ## License
